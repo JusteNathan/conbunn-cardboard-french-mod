@@ -1,7 +1,7 @@
 # Héberger le mod et publier le guide Steam
 
 Fichier prêt à envoyer : `dist/CC-Traduction-Francaise.zip` (environ 6 Mo).
-Il contient le dossier `CC-Traduction-Francaise/` avec le mod, les scripts, le README et le guide.
+Il contient le dossier `CC-Traduction-Francaise/` avec le mod, les scripts et le README.
 
 ## Option 1 — GitHub Releases (recommandé)
 
@@ -9,14 +9,14 @@ Gratuit, lien stable, pas de compte vendeur, téléchargement direct.
 
 1. Crée un dépôt public sur github.com, nom par exemple `conbunn-cardboard-french`.
 2. Décompresse ce dossier de travail dans le dépôt, ou envoie seulement :
-   `mod/`, `Traduction-Francaise.sh`, `Traduction-Francaise.bat`, `Traduction-Francaise.ps1`, `README.txt`, `GUIDE-STEAM.md`.
+   `mod/`, `Traduction-Francaise.sh`, `Traduction-Francaise.bat`, `Traduction-Francaise.ps1`, `README.txt`.
    Pour rester sous la limite de fichiers de GitHub (100 Mo par fichier, pas de souci ici), rien à faire : le plus gros fichier fait 16 Mo.
 3. Dans le dépôt : onglet **Releases** → **Create a new release**.
 4. Tag : `v1.0`. Titre : `Traduction française 1.0`.
 5. Joins `dist/CC-Traduction-Francaise.zip` dans **Attach binaries**.
 6. Publie. Le lien de téléchargement est l'URL du fichier `.zip` de la release.
 
-Le fichier `dist/CC-Traduction-Francaise.zip.sha256` donne l'empreinte SHA-256 du zip, à coller dans la release.
+GitHub affiche l'empreinte SHA-256 du zip à côté du fichier dans la release.
 
 ## Option 2 — itch.io
 
@@ -38,13 +38,13 @@ Gratuit, sans limite de taille, lien très stable.
 
 1. Page de Conbunn Cardboard dans Steam → onglet **Guides** → **Créer un guide**.
 2. Titre : `Traduction française (FR) — installation facile`.
-3. Colle le contenu de `GUIDE-STEAM.md` dans l'éditeur.
+3. Colle le texte du guide dans l'éditeur.
 4. Remplace `[LIEN DU MOD — à coller ici]` par le lien de téléchargement.
 5. Ajoute une image d'en-tête (une capture du jeu en français, ou le drapeau français sur fond sombre).
 6. Langue du guide : **Français**.
 7. Publie.
 
-Note : l'éditeur Steam accepte le BBCode. Les titres `##` et le `**gras**` du fichier restent lisibles en texte brut ; pour un rendu propre dans Steam, remplace les titres par `[h2]...[/h2]` et le gras par `[b]...[/b]`.
+Note : l'éditeur Steam accepte le BBCode. Les titres `##` et le `**gras**` du guide restent lisibles en texte brut ; pour un rendu propre dans Steam, remplace les titres par `[h2]...[/h2]` et le gras par `[b]...[/b]`.
 
 ## Après une mise à jour du jeu
 
